@@ -1,0 +1,14 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# raw n8n exports (publish only sanitised copies in workflows/)
+exports/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
